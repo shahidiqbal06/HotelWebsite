@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+@import "tailwindcss";
+
+@theme{
+  --color-primary: #2563eb;
+  --color-secondary:#FBBF24;
+}
+
+
+*{
+  font-family: outfit;
+}
+
+.font-playfair {
+  font-family: "Playfair Display", serif !important;
+}
+
+
+.ultimate {
+  position: absolute;
+  width: 221px;
+  height: 32px;
+  left: 112px;
+  top: 294px;
+
+  background-color: #49B9FF;
+  border-radius: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.Discover {
+  width: 598px;
+  height: 114px;
+  position: absolute;
+  top: 339px;
+  left: 112px;
+  opacity: 1;
+  transform: rotate(0deg);
+
+  font-family: "Playfair Display", serif;
+  font-weight: 800;
+  font-size: 60px;
+  line-height: 57px;
+  letter-spacing: 0;
+  color: #ffffff;
+}
+
+.unparalleled {
+  width: 475px;
+  height: 40px;
+  position: absolute;
+  top: 467px;
+  left: 115px;
+  opacity: 1;
+  transform: rotate(0deg);
+
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #ffffff;
+}
+.search {
+  width: 824px;
+  height: 90px;
+  background-color: white;
+  border-radius: 8px;
+
+  /* If following Figma exactly */
+  position: absolute;
+  top: 525px;
+  left: 112px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 16px 24px;
+  box-sizing: border-box;
+  color:gray
+}
+
+
+
+
+
